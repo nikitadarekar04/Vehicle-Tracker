@@ -51,7 +51,7 @@
     "jsonwebtoken": "latest",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.454.0",
-    "mongodb": "^6.20.0",
+    "mongodb": "^5.9.2",
     "mongoose": "^8.18.2",
     "next": "^14.2.32",
     "next-auth": "^4.24.11",

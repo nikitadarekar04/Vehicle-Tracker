@@ -17,4 +17,5 @@ export async function POST(request: Request) {
   const token = sign({ id: user.id, role: user.role }, process.env.JWT_SECRET!, { expiresIn: "1d" })
   cookies().set("auth-token", token, { httpOnly: true, path: "/", maxAge: 86400 })
   return NextResponse.json({ success: true, user: { _id: user._id, name: user.name, role: user.role, email: user.email } })
+
 }
