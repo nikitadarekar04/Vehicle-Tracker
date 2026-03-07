@@ -3875,7 +3875,7 @@
 #       use-callback-ref: 1.3.3(@types/react@18.3.18)(react@18.3.1)
 #       use-sidecar: 1.1.3(@types/react@18.3.18)(react@18.3.1)
 #     optionalDependencies:
-#       '@types/react': 18.3.18
+#       '@types/react': 18.3.18npm run build
 
 #   react-resizable-panels@2.1.7(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
 #     dependencies:
